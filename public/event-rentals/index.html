@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Rentals · Stache Pad Sound</title>
+<meta name="description" content="Sound system rentals for parties in Fire Island Pines: speakers, subs, mics and DJ gear, delivered and set up. Request a quote.">
+<link rel="canonical" href="https://stachepad.com/event-rentals/">
+<meta property="og:title" content="Event Rentals · Stache Pad Sound">
+<meta property="og:image" content="https://stachepad.com/assets/img/deck.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@125,700&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="/" aria-label="Stache Pad home"><img src="/assets/img/logo.svg" alt="Stache Pad"></a>
+  <button class="menu" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">☰</button>
+  <ul>
+    <li><a href="/">Home Rentals - 628 FIB</a></li>
+    <li><a href="/event-rentals/" aria-current="page">Event Rentals</a></li>
+    <li><a href="/pines-guide/">Joey's Fire Island Tips</a></li>
+    <li><a class="cta" href="/book/">Book a week</a></li>
+  </ul>
+</div></nav>
+
+<header class="bookhero"><div class="wrap">
+  <h1>Stache Pad Sound.</h1>
+  <p>Throwing something in the Pines? Borrow the DJ's sound system. Pick a package, tell us about the party, and Joey sends you a quote.</p>
+</div></header>
+
+<main class="wrap bk">
+  <div class="note">Quote only. Every island job is a little different (getting gear down the boardwalk, setup, how long you need it), so Joey prices each one and sends you a number.</div>
+
+  <h2>Pick your package</h2>
+  <div id="gearList" class="grid"><div class="loading">Loading gear…</div></div>
+
+  <form id="gearForm" class="card show" novalidate>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row">
+      <div><label for="g-name">Name</label><input id="g-name" name="name" autocomplete="name" required></div>
+      <div><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="g-phone">Phone</label><input id="g-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="row">
+      <div><label for="g-date">Event date</label><input id="g-date" name="eventDate" type="date" required></div>
+      <div><label for="g-loc">Where in the Pines?</label><input id="g-loc" name="location" placeholder="House address or walk"></div>
+      <div><label for="g-guests">Rough guest count</label><input id="g-guests" name="guests" type="number" min="1"></div>
+    </div>
+    <div class="row">
+      <div>
+        <label>Need help setting up?</label>
+        <div class="seg">
+          <label><input type="radio" name="setup" value="yes" checked> Yes please</label>
+          <label><input type="radio" name="setup" value=""> We've got it</label>
+        </div>
+      </div>
+      <div><label for="g-dj">Need a DJ too?</label><input id="g-dj" name="dj" placeholder="Joey, or who you've booked"></div>
+    </div>
+    <div class="row"><div><label for="g-msg">Tell us about it</label><textarea id="g-msg" name="message" placeholder="Pool party, sunset set, birthday, start and end time…"></textarea></div></div>
+    <button class="btn" type="submit">Request a quote</button>
+    <div class="err" id="gearErr" role="alert"></div>
+  </form>
+  <div class="done" id="gearDone">
+    <h3>Request sent.</h3>
+    <p>Joey will email you a quote. If the date is close, a DM on <a href="https://www.instagram.com/stachepad.fip/">Instagram</a> doesn't hurt either.</p>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <div>Stache Pad · 628 Fire Island Blvd, Fire Island Pines, NY 11782</div>
+  <div><a href="/faq/">FAQ</a> · <a href="mailto:hi@stachepad.com">hi@stachepad.com</a> · <a href="https://www.instagram.com/stachepad.fip/">@stachepad.fip</a></div>
+</div></footer>
+<script src="/assets/config.js"></script>
+<script src="/assets/book.js"></script>
+</body>
+</html>
