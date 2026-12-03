@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a week · Stache Pad</title>
+<meta name="description" content="2027 weeks and prices at Stache Pad, 628 Fire Island Blvd in Fire Island Pines. Pick your weeks and send a request.">
+<link rel="canonical" href="https://stachepad.com/book/">
+<meta property="og:title" content="Book a week · Stache Pad">
+<meta property="og:image" content="https://stachepad.com/assets/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@125,700&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="/" aria-label="Stache Pad home"><img src="/assets/img/logo.svg" alt="Stache Pad"></a>
+  <button class="menu" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">☰</button>
+  <ul>
+    <li><a href="/">Home Rentals - 628 FIB</a></li>
+    <li><a href="/event-rentals/">Event Rentals</a></li>
+    <li><a href="/pines-guide/">Joey's Fire Island Tips</a></li>
+    <li><a class="cta" href="/book/" aria-current="page">Book a week</a></li>
+  </ul>
+</div></nav>
+
+<header class="bookhero"><div class="wrap">
+  <h1>Book your week at Stache Pad.</h1>
+  <p>The whole house, Thursday to Wednesday. Tap one or more weeks, send the request, and Joey gets back to you with next steps. Nothing is charged here.</p>
+</div></header>
+
+<main class="wrap bk" id="stay">
+  <div class="included">
+    <div>
+      <h3>Every week includes</h3>
+      <ul>
+        <li>The whole house: 3 bedrooms (1 king, 4 twin XL), 2 full baths</li>
+        <li>Hot tub, outdoor shower, washer/dryer</li>
+        <li>Linens, towels and the kitchen basics</li>
+        <li>1Gbps Wi-Fi and a desk with a monitor in every bedroom</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Just need a room?</h3>
+      <p>Weeks still open about four weeks out are marked <b>Rooms open</b>. Pick one and choose "Just a room" in the form.</p>
+    </div>
+  </div>
+
+  <div class="discount"><b>Staying longer?</b> Book 3 or more weeks and take $1,000 off.</div>
+
+  <h2>Pick your week</h2>
+  <div class="legend">
+    <span>Price = whole house for the week</span>
+    <span>"Rate upon request" = ask Joey</span>
+    <span>Faded = taken</span>
+  </div>
+  <div id="weeks" class="loading">Loading the calendar…</div>
+
+  <form id="stayForm" class="card" novalidate>
+    <div class="picked" id="pickedSummary"></div>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row" id="typeRow" hidden>
+      <div>
+        <label>What do you need?</label>
+        <div class="seg">
+          <label><input type="radio" name="type" value="Whole house" checked> Whole house</label>
+          <label><input type="radio" name="type" value="Single room"> Just a room</label>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div><label for="s-name">Name</label><input id="s-name" name="name" autocomplete="name" required></div>
+      <div><label for="s-email">Email</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="row">
+      <div><label for="s-phone">Phone</label><input id="s-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div><label for="s-ig">Instagram</label><input id="s-ig" name="instagram" placeholder="@"></div>
+      <div><label for="s-size">How many people?</label><input id="s-size" name="groupSize" type="number" min="1"></div>
+    </div>
+    <div class="row"><div><label for="s-msg">Anything else?</label><textarea id="s-msg" name="message" placeholder="Who's coming, what you're celebrating, questions…"></textarea></div></div>
+    <button class="btn" type="submit">Send request</button>
+    <div class="err" id="stayErr" role="alert"></div>
+  </form>
+  <div class="done" id="stayDone">
+    <h3>Got it. You're on the list.</h3>
+    <p>Joey will reach out soon to confirm dates and send the contract. Check your email (and maybe your spam folder).</p>
+    <button class="btn ghost" type="button" onclick="location.reload()">Request another week</button>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <div>Stache Pad · 628 Fire Island Blvd, Fire Island Pines, NY 11782</div>
+  <div><a href="/faq/">FAQ</a> · <a href="mailto:hi@stachepad.com">hi@stachepad.com</a> · <a href="https://www.instagram.com/stachepad.fip/">@stachepad.fip</a></div>
+</div></footer>
+<script src="/assets/config.js"></script>
+<script src="/assets/book.js"></script>
+</body>
+</html>
